@@ -1,0 +1,76 @@
+/* Global styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    background: linear-gradient(180deg, #0a0a1a, #3a0066);
+    background-attachment: fixed;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #ff00e6;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    text-shadow: 0 0 10px #ff00e6;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ff66ff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-shadow: 0 0 10px #ff66ff;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.85;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background-color: transparent;
+    color: #00eaff;
+    border: 2px solid #00eaff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    text-shadow: 0 0 8px #00eaff;
+}
+
+button:hover {
+    background-color: #00eaff;
+    color: #000;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    border-top: 2px solid #ff00e6;
+    margin-top: 80px;
+    opacity: 0.7;
+}
